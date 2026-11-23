@@ -166,6 +166,24 @@
   ],
   "articles": [
     {
+      "id": "9388e956-d1ac-4933-bef3-8bb86da67212",
+      "title": "GitHub 周榜 · 2026-W47 · 6900 个破解软件同名仓空降霸榜尾部 10 席 + Rust 重写工具双雄并立",
+      "categories": [
+        "github-trending"
+      ],
+      "tags": [
+        "github",
+        "ai",
+        "agent",
+        "llm",
+        "github-weekly-ranking"
+      ],
+      "date": "2026-11-23 08:40",
+      "pinned": null,
+      "summary": "AI/agent/LLM 主题 2026-11-16..2026-11-22 新创建热门仓库榜单(30 条全部为新上、零连榜;口径:窗口内新仓按当前总星排序)。[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) 7996⭐ 登顶,record→port→check→lift 四步把\"用 AI 重写代码\"变成\"用录制基线证明重写\",Prettier 17224 条用例逐字节一致;[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) 1898⭐ 是同赛道反向取法——只重写那 5% 慢的函数,两个 issue 区并读很说明问题:前者是\"正确被误判为错\"(NumPy 2 编码层致 1117/6200 假不匹配),后者是\"错误被误判为对\"(same() 把 list 与 tuple 判等,verify 给绿灯但程序炸在 unhashable type);[iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) 2094⭐ 音频优先全本地切竖屏短视频,85 分钟流 97 秒剪完,零 API 花费;[sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) 1961⭐ 爬坡本地 LLM 速度的 agent skill,六步方法论+六道发布闸门,PR 里主动提交反例;[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) 516⭐ Antigravity 的 MCP 加速插件,LLM 轮次 -34%、token 配额 -31%、上传 -40%。本期最大信号是安全向:#21-#30 十席全是 \"XX Pro for Windows\" 破解软件引流仓,分属十个 owner 却共用同一个 payload https://windows-installer.pro/v1/ektqzf3158,该端点按 UA 分流,浏览器 UA 返假脚本、PowerShell UA 返 3488 字节真脚本(加 Defender 排除项、关 SmartScreen、抓全屏截图回传、清剪贴板与 PSReadLine 历史),第三段是 5062637 字节 x64 PE(sha256 90f97bde…,时间戳伪造为 2034,含 protectedpack_cryptstubloader.exe);全网同命名簇 6900 个仓(仅 11-21 一天 1175 个),榜尾三分之一席位被同一恶意载荷占掉。另有 [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) 2746⭐ 的 execute_blender_code 未沙箱 exec() 任意代码执行(提示注入即可在 Blender 进程内执行),以及 [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) 392⭐ 给 Hermes Agent 专建检测规则目录(4 条 KQL + 2 条 Sentinel + 3 条 Sigma,列四起真实战例)。语言分布:英文 29 / 中文 1;in:readme 为子串级匹配,Top 30 内约 5 席非 AI 产品(homeport/riemann-hypothesis-lean/datacat/ink-studio/google-trial-tool)。",
+      "file": "/assets/articles/github-trending/github-weekly-2026-W47.md"
+    },
+    {
       "id": "5dff11af-1741-48fb-90ed-a7c99378b216",
       "title": "GitHub 周榜 · 2026-W39 · jev-chat-jarvis 单生态 6775⭐ 一家独大 + Nokia+Hunyuan 联合署名 AnyJev 入局决策模型",
       "file": "/assets/articles/github-trending/github-weekly-2026-W39.md",
