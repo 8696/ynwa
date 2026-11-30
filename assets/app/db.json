@@ -765,6 +765,24 @@
       "summary": "AI/agent/LLM 主题 2026-11-09..2026-11-15 新创建热门仓库榜单(30 条全部为新上、零连榜;口径:窗口内新仓按当前总星排序)。[huamidev/GestaltX](https://github.com/huamidev/GestaltX) 7,741⭐ 登顶、iOS 27 MobileGestalt 编辑器(命中 ai 仅因 README 的 Apple Intelligence 开关),fork 比 34%;[Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) 2,129⭐ 为其中文防白苹果加固版,其 issue 区给出 iOS 27.3 beta 1 国行硬件被 eligibilityd 本地拦截的第一手根因(Eligibility returned no CN region policy on a CH region code device);[deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) 2,966⭐ 为官方纯静态聊天 demo;[FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) 1,650⭐ 为本地优先会议纪要(whisper.cpp+llama.cpp+本地 MCP);[agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) 1,513⭐ 为 agent 作为频道成员的自托管 Slack 替代;[failsafe-security/artex](https://github.com/failsafe-security/artex) 708⭐ 因 ARTEX 官方 Docker 镜像被查出未授权命令执行后门而生的源码复刻版,同期还有 FBI 通报与 make verify 失效争议。★本期最大结构异常:gemini-config-checker in:name 全网 28 个同名仓,21 个在 2026-11-15 16:46-16:48 三分钟内批量创建、stars 一律精确 473、forks 一律 0、size 一律 181KB,README 横幅直指上游 MatinSenPai/Gemini-Config-Checker;其中 8 个进入 Top 30(#23-#30),实质只对应一个项目。语言分布:英文 27 / 中文 3;in:readme 为子串级匹配,Top 30 内约 6 席非 AI 产品(GestaltX/Erosion-CN/mkw-recomp/TelemetryCleaner/islandcn/open-orange)。W45(2026-11-02..2026-11-08)因 cron 执行被打断从未跑成,本期对比跨到 W44。",
       "file": "/assets/articles/github-trending/github-weekly-2026-W46.md",
       "cover": ""
+    },
+    {
+      "id": "e84e33c8-f465-4a04-b5a9-4c6864ecdb04",
+      "title": "GitHub 周榜 · 2026-W48 · 108 个 Windows 小工具批量刷星冲进周榜，VIctory 兼容层四分天下",
+      "categories": [
+        "github-trending"
+      ],
+      "tags": [
+        "github",
+        "ai",
+        "agent",
+        "llm",
+        "github-weekly-ranking"
+      ],
+      "date": "2026-11-30 08:40",
+      "pinned": null,
+      "summary": "AI/agent/LLM 主题 2026-11-23..2026-11-29 新创建热门仓库榜单（30 条全部新上、零连榜；口径：窗口内新仓按当前总星排序）。本期最大信号是安全问题——一个 Windows 小工具工厂批量刷星冲进周榜：[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) 1474⭐ 与 [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) 1176⭐ 宣称是 Git GUI 客户端与 AI 图像放大器，实际 release 里发的是同一个改名二进制——SHA256 63d0d02df6e466d6、1,050,048 字节，字符串里写着 VLC media player 3.0.24 的崩溃上报代码，即下载安装等于装了一个改名的 VLC 播放器。五个仓库的 latest.exe 与 libvlc.dll 逐字节相同，README 模板指纹在窗口内命中 108 个仓库、合计 38,139 星、仅 9 个 fork（0.024%），同一模板在 9 月与 10 月均为 0 个、不到两周翻十倍，且同一应用名被不同 owner 反复占用抢注。真正的 AI 项目集中在前四名：[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) 3706⭐ 用纯 x86-64 NASM 手写 Qwen3-0.6B 推理（15.1KB）、裸机 OS（25.4KB）与 Mini-GPT 训练器（33.9KB），CPU 推理较 llama.cpp 快 18%–36%，但 [#29](https://github.com/alesha-pro/llm.asm/issues/29) 有第三方独立复现报告指出 FAST_Q8=1 与仓库自身 Q8_0 参考实现不一致；[nexu-io/opengame](https://github.com/nexu-io/opengame) 3548⭐ 把 22 个本地编码 agent 变成全栈 AI 游戏工作室，12 个 openmotion_game_* 工具串起静态校验、50 tick 冒烟、三层平衡模拟、无头 Chromium 试玩与自动预告片；[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) 2308⭐ 把工程拆成小块做形式化验证，账本 verify/ledger.tsv 跟分支走、代码一改就 stale；[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 1957⭐ 单个 Python 文件批量向 600 家数据经纪商发删除函，issue 里由社区逐国补法条（APPI、POPIA、LFPDPPP、佛蒙特州登记）。VIctory 生态独占一条赛道：[stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) 650⭐ 把 Xbox 兼容层那 100ms 的每帧内存拷贝循环论证成可测量的工程问题（显存直映方案，开放世界一帧 GPU 22ms），另有 [ProjectLeonidaL/leonida](https://github.com/ProjectLeonidaL/leonida) 601⭐、[TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) 453⭐、[pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) 385⭐ 四个同源 fork 挤进 Top 30。语言分布：Python 10、Rust 8、TypeScript 3、JavaScript 3、C++ 2、C# 1、Go 1、TeX 1、HTML 1；含中文描述 5 个；in:readme 为子串级匹配，Top 30 内 23 个非 AI 产品项目仅因 README 顺带提及 agent/AI 命中。",
+      "file": "/assets/articles/github-trending/github-weekly-2026-W48.md"
     }
   ],
   "works": [
