@@ -783,6 +783,25 @@
       "pinned": null,
       "summary": "AI/agent/LLM 主题 2026-11-23..2026-11-29 新创建热门仓库榜单（30 条全部新上、零连榜；口径：窗口内新仓按当前总星排序）。本期最大信号是安全问题——一个 Windows 小工具工厂批量刷星冲进周榜：[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) 1474⭐ 与 [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) 1176⭐ 宣称是 Git GUI 客户端与 AI 图像放大器，实际 release 里发的是同一个改名二进制——SHA256 63d0d02df6e466d6、1,050,048 字节，字符串里写着 VLC media player 3.0.24 的崩溃上报代码，即下载安装等于装了一个改名的 VLC 播放器。五个仓库的 latest.exe 与 libvlc.dll 逐字节相同，README 模板指纹在窗口内命中 108 个仓库、合计 38,139 星、仅 9 个 fork（0.024%），同一模板在 9 月与 10 月均为 0 个、不到两周翻十倍，且同一应用名被不同 owner 反复占用抢注。真正的 AI 项目集中在前四名：[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) 3706⭐ 用纯 x86-64 NASM 手写 Qwen3-0.6B 推理（15.1KB）、裸机 OS（25.4KB）与 Mini-GPT 训练器（33.9KB），CPU 推理较 llama.cpp 快 18%–36%，但 [#29](https://github.com/alesha-pro/llm.asm/issues/29) 有第三方独立复现报告指出 FAST_Q8=1 与仓库自身 Q8_0 参考实现不一致；[nexu-io/opengame](https://github.com/nexu-io/opengame) 3548⭐ 把 22 个本地编码 agent 变成全栈 AI 游戏工作室，12 个 openmotion_game_* 工具串起静态校验、50 tick 冒烟、三层平衡模拟、无头 Chromium 试玩与自动预告片；[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) 2308⭐ 把工程拆成小块做形式化验证，账本 verify/ledger.tsv 跟分支走、代码一改就 stale；[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 1957⭐ 单个 Python 文件批量向 600 家数据经纪商发删除函，issue 里由社区逐国补法条（APPI、POPIA、LFPDPPP、佛蒙特州登记）。VIctory 生态独占一条赛道：[stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) 650⭐ 把 Xbox 兼容层那 100ms 的每帧内存拷贝循环论证成可测量的工程问题（显存直映方案，开放世界一帧 GPU 22ms），另有 [ProjectLeonidaL/leonida](https://github.com/ProjectLeonidaL/leonida) 601⭐、[TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) 453⭐、[pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) 385⭐ 四个同源 fork 挤进 Top 30。语言分布：Python 10、Rust 8、TypeScript 3、JavaScript 3、C++ 2、C# 1、Go 1、TeX 1、HTML 1；含中文描述 5 个；in:readme 为子串级匹配，Top 30 内 23 个非 AI 产品项目仅因 README 顺带提及 agent/AI 命中。",
       "file": "/assets/articles/github-trending/github-weekly-2026-W48.md"
+    },
+    {
+      "id": "0efee74a-1f5d-4a59-bd98-ffb3f9a4d835",
+      "title": "GitHub 周榜 · 2026-W50 · 11 个 Blender 插件仓共用同一份二进制 + 两大量化课程仓互为镜像",
+      "categories": [
+        "github-trending"
+      ],
+      "tags": [
+        "github",
+        "ai",
+        "agent",
+        "llm",
+        "github-weekly-ranking"
+      ],
+      "date": "2026-12-14 08:40",
+      "pinned": null,
+      "summary": "AI/agent/LLM 主题 2026-12-07..2026-12-13 新创建热门仓库榜单（30 条全部新上、零连榜；口径：窗口内新仓按当前总星排序）。本期最大信号是安全与信任问题——一个 11 仓的 Blender 插件产线在同一周成型，所有仓发的是同一个二进制：release 资产 SHA256 完全一致（d2a14944c952605ac6c7ae66f3eed0b7e32f319af7d581a6e96da24b50b26315、12,846,991 字节、82 个条目、顶层目录一律叫 blender-ai-mcp-addon、内部 README 标题一律是 # mcp-for-blender-pro），却对外各说各话——Meshmuse 称 AI 场景助手、Patchmind 称局部重绘、Quadsmith 称四边面重拓扑、Kelvara 称灯光工作室、Sinewly 称绑定工具；该二进制源自 ahujasid/mcp-for-blender（38,805⭐、GPL-3.0），其 README 明写「We do not distribute ZIP files from other accounts.」，且该上游 releases 数为 0 从未以 ZIP 分发，而这批仓 README 首行下载链接统一指向 vk.com；其中 2 席（#11、#24）进入 Top 30。另一处信任问题是两大量化课程仓互为镜像：RitOnchain/awesome-claude-trading（4,511⭐）与 51bodila/awesome-chatgpt-trading（990⭐）的 9 个同名文件比对为 1 个完全相同、6 个相似度 0.90–0.95，差异几乎全是 Claude→ChatGPT 字符串替换，两仓各自声明 MIT+CC BY 4.0 但均未致谢对方，且都把 hft.md 与 quants.md 当自家外链（那两站页脚署名 @RitOnchain），两账号合计占四席（#1、#2、#7、#16）。真正值得看的是头部硬功夫：[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) 4,511⭐ 是 44 策略/13 回测/100 提示词的量化课程，PR #3 直接修五个会扭曲回测结果的 bug；[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) 3,777⭐ 是 10 层 50 公式 152 函数 226 测试全绿的量化数学库，issue #4 精确指出 MinTRL 置信度与判决阈值不一致、看跌看涨平价缺股息率 q；[anshpay/simbox](https://github.com/anshpay/simbox) 3,126⭐ 在 Linux 上零虚拟机跑 iOS/watchOS 27.2 模拟器，README 顶部主动列出苹果许可风险；[sai2fast/zword](https://github.com/sai2fast/zword) 2,800⭐ 是给 AI agent 用的 Rust 逆向引擎，issue #69 中作者当场承认 AArch64 svc 限制并在 0.2.2 修复，issue #82 由社区对账抓出 README 分数卡仍是旧版并已修正；[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) 3,092⭐ 的 10 条 issue 每条都定位到文件行号并附修复 PR；[anomalyco/tear](https://github.com/anomalyco/tear) 1,743⭐ 的 Cloudflare Durable Object 兼容缺口由用户报告→作者认账→PR 合并→复验再挖三个后续缺口形成闭环；[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) 1,985⭐ 暴露 Windows 桌面版 SSLKEYLOGFILE 相对路径导致 LM worker 崩溃、杀进程后 serve 残留占端口 23765 等真问题。安全面另有两处：W48 的 Windows 小工具工厂仍在运行（README 双标记指纹本窗口命中 13 仓，两个 .exe 的 git blob SHA1 同为 41b7e30c…即改名同一二进制），以及 premiere-pro-for-windows 一对 58 分钟内先后创建、stars 差 1、forks 均为 0 的破解软件 SEO 家族，均未进 Top 30。分布：英文描述 27 / 中文描述 3；in:readme 为子串级匹配，本档仅 3 席因顺带提及命中（误召比例远低于 W44）。上期 W49（2026-11-30..2026-12-06）快照已生成但文章从未发布，故本期为首个补齐的周榜。",
+      "file": "/assets/articles/github-trending/github-weekly-2026-W50.md",
+      "cover": ""
     }
   ],
   "works": [
