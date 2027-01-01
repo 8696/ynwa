@@ -161,7 +161,7 @@
     {
       "id": "github-monthly-ranking",
       "name": "GitHub月榜",
-      "description": "AI/agent/LLM 主题当月新创建热门仓库榜单(每月 1 号 06:00 CST 跑)"
+      "description": "AI/agent/LLM 主题当月新创建热门仓库榜单(每月 1 号 09:10 CST 跑)"
     }
   ],
   "articles": [
@@ -839,6 +839,25 @@
       "pinned": null,
       "summary": "AI/agent/LLM 主题 2026-12-21..2026-12-27 新创建热门仓库榜单（30 条全部新上、零连榜；口径：窗口内新仓按当前总星排序）。本期最大信号是一条本周才开张的刷星产线：2026-12-22 22:16–23:48（UTC）92 分钟内批量生成 668 个仓库，共用同一套 README 模板与同一个下载后端，星数全部落在 428–445（中位数 436）、fork 合计仅 2 个、合计 291,287 星；同模板检索在窗口内共 1,353 个仓，而 2026-12-20 之前的历史窗口命中为 0。榜内第 28/29/30 名 [putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai) 443⭐、[krishnaghosh502/refact-ai](https://github.com/krishnaghosh502/refact-ai) 441⭐、[GreenCoreFast/gpt-researcher](https://github.com/GreenCoreFast/gpt-researcher) 441⭐ 属该产线——经 git blob SHA1 比对，三仓同路径同尺寸文件有 8–11 个（docs/assets/dom.*.js 均 10,107 字节、files/errors.rs 1,123–1,128 字节），MIT LICENSE 的 blob SHA1 三仓全同（245a8bf6d4c0），仓库内无任何产品源码；其 docs/index.html 的 install-link 字符码均指向同一后缀前缀 https://file-installer.cc/v1/6b9ajgy63r，四个不同仓该端点返回内容 SHA256 完全相同（27759a646211acf5…，182 字节），是一段打印「No issues found.」的假扫描 PowerShell 而非安装包；全程只读未运行。1,000 个抽样仓里 265 个冒用真实商业音频品牌（u-he/FabFilter/Arturia/Soundtoys/Waves/Softube），257 个带 AI 关键词，是本期 in:readme 口径的主要供给方。另一条主线是 Blood 语言生态四席进榜：[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) 4,587⭐ 是用 Blood 写的代码优先电影工作室（issue 里有精确到 commit 的 Linux 嵌套玻璃渲染差值复现）、[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) 3,295⭐ 是 26MB 单文件无头浏览器并内置 MCP server、[danielwh2/dormer](https://github.com/danielwh2/dormer) 470⭐ 是带 WebKit 视图的 macOS 确定性渲染引擎、[21ar/open-ui](https://github.com/21ar/open-ui) 5,474⭐ 是 2,400+ 真实 UI 交互库。本期最有价值的是 [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) 1,082⭐ 的学术诚信实录：外部审稿人直接开 issue 标题写「This looks more like marketing than serious research」，作者承认 PoC 跑得太急并换掉整个引擎（改用 hkv_cuda_l4 的 Linux O_DIRECT + Triton NVMe L4 分页）、改用朴素工程命名、附上 48GB L40S 原始收据；另一篇 issue 指出 README 声称的「0 escalations」与提交收据不符，作者确认是 spill_boundary.py 的全局判定 bug 并补了单元测试，还公开了零样本在线 TTT 逐字 ID 命中 0/3 的负面结果并据此调整路线。其余亮点：[fursonek/smooth](https://github.com/fursonek/smooth) 8,732⭐ 是 Rust 写的 Windows 11 外壳，把 AI 套餐额度做成栏上的环，1,007 个 open issue；[yetone/alma](https://github.com/yetone/alma) 6,888⭐ 是跨平台 AI agent harness，issue #775 完整定位了 lane 线程 reasoning_effort 固定 medium 导致 DeepSeek V4.1 静默失败的 bug；[pingdotgg/t3os](https://github.com/pingdotgg/t3os) 1,622⭐ 是给 agent 用的无头 OS，issue 里报告了 emoji 经 json.dumps 写入 TOML 导致 Codex 配置全面报错的真 bug；[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) 1,239⭐ 把付费墙定价变成带账可算的判据。需警惕：[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) 1,197⭐ 自称「对抗测试通过率 100%」但无第三方评测、无实质 issue、内测版在 Telegram 群分发。另有 2 席做中转站比价生意（[cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator) 与 [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)，README 相似度仅 4.2%、非同源）。残留：W48 的 VLC 小工具工厂本期仅 19 仓合计 4 星、W50 的 Blender 插件产线 95 仓合计 47 星，均未进 Top 30；W51 的 Skydive 平替家族全部掉出。分布：Python 11、Rust 7、JavaScript 5、Go 2、TypeScript 2、C 1、Objective-C 1、无语言 1；描述含中文 3 条；in:readme 为子串级匹配，本期 3 席非 AI 产品（smooth 为真命中、hybrid-cls-v2 为纯误召、canada-one 因配套 cityguide-mcp 命中）",
       "file": "/assets/articles/github-trending/github-weekly-2026-W52.md",
+      "cover": ""
+    },
+    {
+      "id": "3c118d77-d982-499d-bdeb-385dcffe6e7f",
+      "title": "GitHub 月榜 · 2026-12 · 桌面 Agent 大战 Skydive，Anthropic 带着验证过的编译器空降",
+      "categories": [
+        "github-trending"
+      ],
+      "tags": [
+        "github",
+        "ai",
+        "agent",
+        "llm",
+        "github-monthly-ranking"
+      ],
+      "date": "2027-01-01 09:10",
+      "pinned": null,
+      "summary": "月榜 Top 50：「OpenAI Skydive 开源替代」成 12 月最拥挤赛道（全窗口 README 命中 1,161 个仓），walidboulanouar/freefall 48,292 星断层登顶（流式屏幕 + 决策/规划双模型，48,292 星 / 7,865 fork）；wrong-nebula/sculta 43,104 星做 1.2 MB 纯 Rust agent 建模引擎（布尔运算在 0.7 cm 间隙下算错体积，社区补丁由 Claude Code 编写并自陈不完整）；Anthropic 官方 anthropics/rattle 34,743 星空降（第 3 位）—— 依赖类型语言 + 形式化验证工具链，README 自标「未维护、未审计、勿用于生产」；anomalyco/blood 32,616 星同月衍生 bloodshot 与 blood-browser 两个续作；头部极陡（Top 7 过 2 万星、第 8 名掉到 1.4 万）；已确认冒名仓 hawerjamon/freefall 搬运真仓 98.0% 文件（1,729 个 blob SHA1 逐字节相同），改中文 README 与官网挂 Telegram 引流，下载端点全指向自身、无恶意外链但 release 零资产；W52 安装页刷星产线在 12 月继续开张（1,027 仓同日产出、星数 597–612 窄带、fork/star 0.0017%、大量冒用音频插件品牌），因星数不足未进榜。",
+      "file": "/assets/articles/github-trending/github-monthly-2026-12.md",
       "cover": ""
     }
   ],
